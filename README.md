@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-terminal.svg" width="100%" alt="Tanmoy Ganguly — Data Engineering, Infrastructure and Open Source"/>
+<img src="./assets/profile-terminal.svg" width="100%" alt="Tanmoy Ganguly — Data Engineering and Infrastructure"/>
 
 [**Portfolio**](https://www.xanmoy.dev/) · [**Projects**](https://www.xanmoy.dev/projects) · [**Repositories**](https://github.com/xanmoy?tab=repositories)
 
@@ -8,22 +8,29 @@
 
 </div>
 
-## Engineering
+## Engineering profile
 
-I build data pipelines, analytical infrastructure and automation tools with an emphasis on data quality, reproducibility and maintainability.
+I build data systems that connect operational sources to reliable analytics — from ingestion and transformation to automated quality checks and delivery.
 
 **CLIRNET** · Previously **PwC Acceleration Center India**
 
-> Reliable by design. Validated by default.
+## Selected engineering work
 
-### Systems I build
-
-| Area | Focus |
+| System | Engineering focus |
 | :--- | :--- |
-| Pipelines | ETL/ELT, batch processing |
-| Infrastructure | Analytical databases, APIs |
-| Reliability | Validation, testing, reconciliation |
-| Analytics | Data models, BI, self-service tools |
+| Batch ETL pipelines | Key-based enrichment, schema checks, row-level reconciliation |
+| Self-service data platforms | ClickHouse, FastAPI, Streamlit, filtered exports |
+| Event analytics pipelines | Multi-event aggregation, deduplication, duration validation |
+| Campaign analytics | Large CSV processing, SQLite aggregation, delivery reconciliation |
+| Analytical models | Power BI, ClickHouse, semantic modeling, PBIP version control |
+
+These describe engineering capabilities and work patterns; internal source code and business data are not published here.
+
+## Data platform architecture
+
+<img src="./assets/data-platform.svg" width="100%" alt="Reference data platform: sources, ingestion, storage, transformation, validation and serving"/>
+
+**Design principles:** Idempotency · Data quality · Reproducibility · Observability · Version control
 
 ## Technology ecosystem
 
@@ -71,19 +78,6 @@ My toolkit spans data integration, processing, storage, analytics and software d
 
 **Currently deepening:** Distributed systems, lakehouse architecture, Apache Airflow, Kafka and Spark.
 
-## Data architecture
-
-```text
-Sources (APIs / DBs / Files)
-           ↓
-Ingest → Store → Transform
-           ↓
-Validate → Test → Reconcile
-           ↓
-      Analytics / APIs
-```
-
-**Engineering principles:** Idempotency · Data quality · Observability · Reproducibility · Version control
 
 ## Open source
 
@@ -95,7 +89,7 @@ Validate → Test → Reconcile
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=xanmoy&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58E878&fire=58E878" width="495" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=xanmoy&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58E878&fire=58E878" width="495" alt="Contribution streak"/>
 
 [Explore contribution history](https://github.com/xanmoy)
 
@@ -105,7 +99,7 @@ Validate → Test → Reconcile
 
 <div align="center">
 
-**Build systems. Engineer reliability. Deliver value.**
+**Reliable by design. Validated by default.**
 
 [www.xanmoy.dev](https://www.xanmoy.dev/)
 
