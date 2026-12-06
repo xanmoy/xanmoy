@@ -25,33 +25,65 @@ I build data pipelines, analytical infrastructure and automation tools with an e
 | Reliability | Validation, testing, reconciliation |
 | Analytics | Data models, BI, self-service tools |
 
-### Technology
+## Technology ecosystem
 
-**Data & infrastructure**
+My toolkit spans data integration, processing, storage, analytics and software delivery. Technologies include hands-on tools and areas of ongoing development.
 
-<img src="https://skillicons.dev/icons?i=py,postgres,mysql,aws,docker,linux&perline=6&theme=dark" alt="Python, PostgreSQL, MySQL, AWS, Docker, Linux"/>
+**Languages & query**
 
-Python · SQL · ClickHouse · PostgreSQL · MySQL · SQL Server · Airbyte · Microsoft Fabric
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-3776AB?style=flat-square) ![Java](https://img.shields.io/badge/Java-3776AB?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-3776AB?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3776AB?style=flat-square&logo=typescript&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-3776AB?style=flat-square) ![Power Query M](https://img.shields.io/badge/Power%20Query%20M-3776AB?style=flat-square)
 
-**Software & automation**
+**Data integration & orchestration**
 
-<img src="https://skillicons.dev/icons?i=git,github,fastapi,java,ts,js&perline=6&theme=dark" alt="Git, GitHub, FastAPI, Java, TypeScript, JavaScript"/>
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-2563eb?style=flat-square&logo=apacheairflow&logoColor=white) ![Airbyte](https://img.shields.io/badge/Airbyte-2563eb?style=flat-square&logo=airbyte&logoColor=white) ![Alteryx](https://img.shields.io/badge/Alteryx-2563eb?style=flat-square) ![KNIME](https://img.shields.io/badge/KNIME-2563eb?style=flat-square)
 
-Pandas · Polars · NumPy · Apache Arrow · Streamlit · Pytest · CI/CD · Alteryx · KNIME · Power BI · Superset
+**Distributed processing & streaming**
 
-**Exploring:** Airflow · Kafka · Spark · Lakehouse architecture
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-E25A1C?style=flat-square&logo=apachekafka&logoColor=white)
+
+**Databases & analytical storage**
+
+![ClickHouse](https://img.shields.io/badge/ClickHouse-168aad?style=flat-square&logo=clickhouse&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-168aad?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-168aad?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-168aad?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-168aad?style=flat-square&logo=sqlite&logoColor=white)
+
+**Cloud & data platforms**
+
+![AWS](https://img.shields.io/badge/AWS-0078D4?style=flat-square) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square) ![Azure Blob Storage](https://img.shields.io/badge/Azure%20Blob%20Storage-0078D4?style=flat-square)
+
+**Processing & file engineering**
+
+![Pandas](https://img.shields.io/badge/Pandas-7950a2?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-7950a2?style=flat-square&logo=numpy&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-7950a2?style=flat-square&logo=polars&logoColor=white) ![Apache Arrow](https://img.shields.io/badge/Apache%20Arrow-7950a2?style=flat-square&logo=apachearrow&logoColor=white) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-7950a2?style=flat-square)
+
+**APIs & application engineering**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-009688?style=flat-square&logo=streamlit&logoColor=white) ![Uvicorn](https://img.shields.io/badge/Uvicorn-009688?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square) ![ClickHouse Connect](https://img.shields.io/badge/ClickHouse%20Connect-009688?style=flat-square)
+
+**Business intelligence & modeling**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-b78b12?style=flat-square) ![Apache Superset](https://img.shields.io/badge/Apache%20Superset-b78b12?style=flat-square&logo=apachesuperset&logoColor=white) ![Power Query](https://img.shields.io/badge/Power%20Query-b78b12?style=flat-square) ![TMDL](https://img.shields.io/badge/TMDL-b78b12?style=flat-square) ![PBIP](https://img.shields.io/badge/PBIP-b78b12?style=flat-square) ![DBML](https://img.shields.io/badge/DBML-b78b12?style=flat-square)
+
+**DevOps & engineering tools**
+
+![Docker](https://img.shields.io/badge/Docker-475569?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-475569?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-475569?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-475569?style=flat-square&logo=linux&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-475569?style=flat-square) ![Pytest](https://img.shields.io/badge/Pytest-475569?style=flat-square&logo=pytest&logoColor=white)
+
+**Data formats & connectivity**
+
+![JSON](https://img.shields.io/badge/JSON-52677d?style=flat-square&logo=json&logoColor=white) ![CSV](https://img.shields.io/badge/CSV-52677d?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-52677d?style=flat-square) ![Parquet](https://img.shields.io/badge/Parquet-52677d?style=flat-square) ![ODBC](https://img.shields.io/badge/ODBC-52677d?style=flat-square)
+
+**Currently deepening:** Distributed systems, lakehouse architecture, Apache Airflow, Kafka and Spark.
 
 ## Data architecture
 
-```mermaid
-flowchart TD
-    A[APIs · Databases · Files] --> B[Ingestion]
-    B --> C[Storage]
-    C --> D[Transformation]
-    D --> E[Quality gates]
-    E --> F[Analytics · APIs]
-    E --> G[Validation logs]
+```text
+Sources (APIs / DBs / Files)
+           ↓
+Ingest → Store → Transform
+           ↓
+Validate → Test → Reconcile
+           ↓
+      Analytics / APIs
 ```
+
+**Engineering principles:** Idempotency · Data quality · Observability · Reproducibility · Version control
 
 ## Open source
 
