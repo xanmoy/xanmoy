@@ -1,78 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Tanmoy%20Ganguly&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineering%20%7C%20Data%20Infrastructure&descAlignY=62&descSize=17" width="100%" alt="Tanmoy Ganguly — Data Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=180&section=header&text=Tanmoy%20Ganguly&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Data%20Engineering%20%2F%20Infrastructure&descAlignY=66&descSize=16" width="100%" alt="Tanmoy Ganguly — Data Engineering"/>
 
-<img src="https://img.shields.io/badge/OPEN_TO_WORK-58e878?style=for-the-badge&logo=github&logoColor=0d1117" alt="Open to work"/>
-<a href="https://www.xanmoy.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<img src="https://komarev.com/ghpvc/?username=xanmoy&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views"/>
+**Building reliable data systems, one pipeline at a time.**
+
+<a href="https://www.xanmoy.dev/"><img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<img src="https://img.shields.io/badge/Open_to_Work-58e878?style=for-the-badge" alt="Open to work"/>
 
 </div>
 
-## About
+## About me
 
-I build reliable data pipelines, automated workflows and analytical systems that turn raw data into validated, accessible information.
+I work at the intersection of data engineering, analytics and software engineering. I build automated pipelines, reliable datasets and self-service data tools with an emphasis on correctness, reproducibility and maintainability.
 
-**Current:** CLIRNET  
-**Previously:** PwC Acceleration Center India  
-**Focus:** Data engineering, distributed systems and open source.
+Currently at **CLIRNET** · Previously at **PwC Acceleration Center India**.
 
-## Engineering stack
+## What I build
 
-| Layer | Technologies |
-|:--|:--|
-| Languages | Python · SQL · Java · TypeScript · JavaScript |
-| Processing | Pandas · NumPy · Polars · Apache Arrow |
-| Storage | ClickHouse · PostgreSQL · MySQL · SQL Server |
-| Integration | Airbyte · Alteryx · KNIME |
-| Cloud & Analytics | AWS · Microsoft Fabric · Power BI · Apache Superset |
-| Engineering | Docker · Git · Linux · FastAPI · Streamlit · Pytest |
+- **Data pipelines** — ETL/ELT, batch processing, integration and enrichment.
+- **Data infrastructure** — Analytical databases, self-service extraction and APIs.
+- **Data reliability** — Schema validation, reconciliation, automated tests and logging.
+- **Analytics systems** — Data modeling, semantic layers and business intelligence.
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=py,postgres,mysql,aws,docker,git,github,linux,fastapi,java,ts,js&perline=6&theme=dark" alt="Engineering tools"/>
-</div>
+## Engineering toolkit
 
-## Data systems
+**Languages & databases**
+
+<img src="https://skillicons.dev/icons?i=py,postgres,mysql,java,ts,js&perline=6&theme=dark" alt="Python, PostgreSQL, MySQL, Java, TypeScript, JavaScript"/>
+
+SQL · ClickHouse · SQL Server
+
+**Infrastructure & development**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,fastapi&perline=6&theme=dark" alt="AWS, Docker, Linux, Git, GitHub, FastAPI"/>
+
+Airbyte · Microsoft Fabric · Streamlit · Pytest · CI/CD
+
+**Processing & analytics**
+
+Pandas · NumPy · Polars · Apache Arrow · Alteryx · KNIME · Power BI · Apache Superset
+
+**Exploring**
+
+Apache Airflow · Apache Kafka · Apache Spark · Lakehouse architecture
+
+## From raw data to reliable insights
 
 ```text
-Sources → Ingestion → Storage
-                         ↓
-Analytics ← Quality ← Transform
+        DATA SOURCES
+             |
+         Ingestion
+             |
+          Storage
+             |
+       Transformation
+             |
+      Quality & Testing
+             |
+      Analytics / APIs
 ```
 
-- **Pipelines:** Batch ingestion, transformation, enrichment and validated exports.
-- **Platforms:** Self-service data extraction and analytical workflows.
-- **Reliability:** Schema validation, reconciliation and regression testing.
-- **Analytics:** Data modeling, warehousing and business intelligence.
+My engineering philosophy: validate at every boundary, automate repeatable work and make failures observable.
 
-Currently exploring **Apache Airflow, Kafka, Spark and lakehouse architecture**.
-
-## GitHub telemetry
+## GitHub activity
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/xanmoy?style=for-the-badge&color=58a6ff&label=Followers" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/xanmoy?style=for-the-badge&color=58e878&label=Stars" alt="GitHub stars"/>
+<img src="https://img.shields.io/github/followers/xanmoy?style=flat-square&color=2563eb&label=Followers" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/xanmoy?style=flat-square&color=58e878&label=Stars" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=xanmoy&style=flat-square&color=2563eb&label=Profile+views" alt="Profile views"/>
 
-<img src="https://streak-stats.demolab.com?user=xanmoy&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58E878&fire=58E878" alt="Contribution streak"/>
+<br/>
 
-<a href="https://github.com/xanmoy#year-list-container">View contribution history on GitHub</a>
+<img src="https://streak-stats.demolab.com?user=xanmoy&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58E878&fire=58E878" width="495" alt="GitHub contribution streak"/>
+
+[Explore repositories](https://github.com/xanmoy?tab=repositories) · [Contribution history](https://github.com/xanmoy)
 
 </div>
 
 ## Open source
 
-| Project | Repository |
-|:--|:--|
-| Notion Desktop | [notion-desktop](https://github.com/xanmoy/notion-desktop) |
-| WhatsApp Desktop Client | [whatsapp-desktop-client](https://github.com/xanmoy/whatsapp-desktop-client) |
-| ChatGPT Desktop Client | [chatgpt-desktop-client](https://github.com/xanmoy/chatgpt-desktop-client) |
+- [Notion Desktop](https://github.com/xanmoy/notion-desktop) — Desktop client project.
+- [WhatsApp Desktop Client](https://github.com/xanmoy/whatsapp-desktop-client) — Desktop client project.
+- [ChatGPT Desktop Client](https://github.com/xanmoy/chatgpt-desktop-client) — Desktop client project.
+
+More engineering projects and writing on [xanmoy.dev](https://www.xanmoy.dev/).
+
+---
 
 <div align="center">
 
-### Build reliable systems. Make data useful.
+**Reliable by design. Validated by default.**
 
-[Website](https://www.xanmoy.dev/) · [Projects](https://www.xanmoy.dev/projects) · [GitHub](https://github.com/xanmoy)
+[Website](https://www.xanmoy.dev/) · [Projects](https://www.xanmoy.dev/projects)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0d1117&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0d1117&height=85&section=footer" width="100%" alt=""/>
 
 </div>
