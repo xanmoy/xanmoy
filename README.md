@@ -1,8 +1,6 @@
 <div align="center">
 
-# Tanmoy Ganguly
-
-**Data Engineering · Data Infrastructure · Open Source**
+<img src="./assets/profile-header.svg" width="100%" alt="Tanmoy Ganguly — Data Engineering, Infrastructure and Open Source"/>
 
 Building reliable data systems, one pipeline at a time.
 
